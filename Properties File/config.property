@@ -1,0 +1,12 @@
+
+ChromeDriver = ./ChromeDriverJars/chromedriver.exe
+EdgeDriver   = ./EdgeDriverJars/msedgedriver.exe
+FirefoxDriver= ./FirefoxDriverJars/geckodriver.exe
+
+baseUrl = https://practicetestautomation.com/practice-test-login/
+
+Uname  = username
+Pword  = password
+SignInbtn = //button[@id='submit']
+
+FileLocation = ./Apache Test Data/Test data file.xlsx
